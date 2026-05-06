@@ -50,4 +50,6 @@ Analyzed customer retention trends and churn behavior to identify business insig
 ## Connect With Me
 
 - GitHub: https://github.com/gwademo21
-- LinkedIn: (add later)
+- LinkedIn: www.linkedin.com/in/wade-morrill
+
+
